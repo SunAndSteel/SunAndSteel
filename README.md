@@ -1,5 +1,3 @@
-[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SunAndSteel&theme=react-dark&hide_border=true&area=true&hide_title=true&height=350)](https://github.com/SunAndSteel)
-
 ## Stack
 
 ### Web
