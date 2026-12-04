@@ -82,7 +82,7 @@ svg = [
     'width="800" height="180" viewBox="0 0 800 180">',
     '<rect width="800" height="180" rx="8" fill="#0d1117"/>',
     f'<text x="20" y="24" fill="#e6edf3" font-size="14" '
-    f'font-family="Arial">{total} commits - Personal + Work</text>'
+    f'font-family="Arial">{total} commits</text>'
 ]
 
 for i in range(365):
