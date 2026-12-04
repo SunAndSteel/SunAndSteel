@@ -1,3 +1,9 @@
+
+## Contributions
+
+![Contributions](./contributions.svg)
+
+
 ## Stack
 
 ### Web
